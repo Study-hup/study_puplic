@@ -5,8 +5,7 @@ function P(id,title,ar,lec,mins){ return {id:id,title:title,ar:ar,lec:lec,mins:m
 (function(){ var T=window.COURSES.thermal; if(!T) return;
   T.drive=DRV+"1wL5ryP4HX9tvbnVbTsmEuSVYafRupHgU";
   T.topics.push(P("t7","Second Law & Heat Engines","القانون الثاني والمحركات الحرارية","Second law folder",80),
-                P("t8","Irreversibility, Temperature Scale & Entropy","اللاعكوسية وسلم الحرارة والإنتروبي","Thermo_06–07 · Sheet 1–2",90),
-                P("t9","Gas Mixtures","خلائط الغازات","Final scope (ليس بالميدتيرم)",70)); })();
+                P("t8","Irreversibility, Temperature Scale & Entropy","اللاعكوسية وسلم الحرارة والإنتروبي","Thermo_06–07 · Sheet 1–2",90)); })();
 window.COURSES.manuf = {id:"manuf",code:"MDP281s",name:"Manufacturing Technology",ar:"تكنولوجيا التصنيع",exam:"2027-01-11",period:"الفترة الثانية",color:"#7A5AA6",
  drive:DRV+"14KUxh2QKGVXEW09bfWyz8o_mlFJBDMvd",
  method:"المادة نصفين: تشكيل Forming (د. تيسير) وماكينات Machining (م. باسم). الأسئلة غالباً مفاهيمية. حسابات زمن التشغيل بالورشة مش بالامتحان.",

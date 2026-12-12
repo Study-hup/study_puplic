@@ -1,4 +1,4 @@
-/* MEP211s — المواضيع 7–9 (القانون الثاني والمحركات الحرارية، الإنتروبي، خلائط الغازات). الأرقام محسوبة ومتحقق منها. */
+/* MEP211s — المواضيع 7–8 (القانون الثاني والمحركات الحرارية، الإنتروبي). الأرقام محسوبة ومتحقق منها. */
 (function(){
 var r=String.raw;
 window.FILL("thermal",[
@@ -39,22 +39,6 @@ window.FILL("thermal",[
   {q:r`Air is compressed isentropically from $100\,\text{kPa},\,300\,\text{K}$ to $800\,\text{kPa}$. Find the final temperature.`,src:"Isentropic process",ans:r`$T_2=300\cdot8^{0.2857}=543.4\,\text{K}$`},
   {q:"Show that a process with a negative entropy generation violates the second law, and sketch a T-s diagram of an irreversible adiabatic expansion.",src:"Theory",ans:"راجع ملف الأسئلة رقم 10."},
   {q:r`Define the isentropic efficiency of a compressor and a turbine.`,src:"Definitions",ans:r`$\eta_T=\dfrac{h_1-h_{2a}}{h_1-h_{2s}}$ ؛ $\eta_C=\dfrac{h_{2s}-h_1}{h_{2a}-h_1}$`}
- ]},
-{id:"t9",title:"Gas Mixtures",ar:"خلائط الغازات",lec:"Final scope (ليس بالميدتيرم)",mins:70,
- explain:[
-  {h:"التركيب",p:r`<b>النسبة الكتلية</b> $mf_i=\dfrac{m_i}{m}$ ، <b>النسبة المولية</b> $y_i=\dfrac{N_i}{N}$ (مجموع كل منهما = 1).<br>الكتلة المولية للخليط: $M_{mix}=\dfrac{m}{N}=\sum y_iM_i$ ، وثابت الغاز $R_{mix}=\dfrac{\bar R}{M_{mix}}$.<br>التحويل: $y_i=\dfrac{mf_i/M_i}{\sum mf_j/M_j}$.`},
-  {h:"قانونا دالتون وأماغات",p:r`• <b>Dalton</b> (ضغوط جزئية): $P_i=y_iP$ و $P=\sum P_i$<br>• <b>Amagat</b> (أحجام جزئية): $V_i=y_iV$<br>للخليط المثالي: $u_{mix}=\sum mf_i\,u_i$ ، $C_{v,mix}=\sum mf_i\,C_{v,i}$ ، $C_{p,mix}=\sum mf_i\,C_{p,i}$.`,tip:"قوانين الغاز بالخليط: PV = m R_mix T."}
- ],
- summary:[r`$y_i=\dfrac{N_i}{N}$ ، $mf_i=\dfrac{m_i}{m}$`,r`$M_{mix}=\sum y_iM_i$ ، $R_{mix}=\dfrac{\bar R}{M_{mix}}$`,r`Dalton: $P_i=y_iP$`],
- examples:[
-  {title:"Mole fractions, molar mass and partial pressures",src:"Standard pattern (Gas mixtures)",problem:r`A mixture contains $2\,\text{kmol}$ of N₂ and $3\,\text{kmol}$ of O₂ at $200\,\text{kPa}$ and $300\,\text{K}$. Find the mole fractions, the molar mass, the mass fractions and the partial pressures.`,
-   steps:[["② مولية",r`$N=5$ ⇒ $y_{N_2}=0.4$ ، $y_{O_2}=0.6$`],["③ كتلة مولية",r`$M_{mix}=0.4(28)+0.6(32)=30.4\,\text{kg/kmol}$`],["④ كتلية",r`$m_{N_2}=56,\;m_{O_2}=96\Rightarrow mf_{N_2}=0.368,\;mf_{O_2}=0.632$`],["⑤ ضغوط",r`$P_{N_2}=0.4\cdot200=80\,\text{kPa}$ ، $P_{O_2}=120\,\text{kPa}$`]],answer:r`$M=30.4,\;mf_{N_2}=0.368,\;P_{N_2}=80\,\text{kPa},\;P_{O_2}=120\,\text{kPa}$`},
-  {title:"From mass fractions to R of the mixture",src:"Standard pattern (Gas mixtures)",problem:r`A mixture is $60\%$ N₂ and $40\%$ CO₂ by mass. Find the mole fractions, the molar mass and $R_{mix}$.`,
-   steps:[["① أعداد مولات",r`لكل $1\,\text{kg}$: $N_{N_2}=\dfrac{0.6}{28}=0.02143$ ، $N_{CO_2}=\dfrac{0.4}{44}=0.00909$ ⇒ $N=0.03052$`],["② مولية",r`$y_{N_2}=0.702$ ، $y_{CO_2}=0.298$`],["③ M",r`$M_{mix}=\dfrac{1}{0.03052}=32.77\,\text{kg/kmol}$`],["④ R",r`$R_{mix}=\dfrac{8.314}{32.77}=0.2537\,\text{kJ/kg·K}$`]],answer:r`$y_{N_2}=0.702,\;y_{CO_2}=0.298,\;M=32.77,\;R_{mix}=0.2537$`}
- ],
- practice:[
-  {q:"State Dalton's law of partial pressures and Amagat's law of partial volumes.",src:"Theory",ans:r`$P=\sum P_i$ with $P_i=y_iP$ ؛ $V=\sum V_i$ with $V_i=y_iV$`},
-  {q:r`A mixture of $3\,\text{kg}$ N₂ and $5\,\text{kg}$ O₂ is at $150\,\text{kPa}$. Find the partial pressure of each gas.`,src:"Dalton",ans:r`$N_{N_2}=0.1071,\;N_{O_2}=0.1563\Rightarrow y_{N_2}=0.407$ ؛ $P_{N_2}\approx61\,\text{kPa}$ ، $P_{O_2}\approx89\,\text{kPa}$`}
  ]}
 ]);
 })();
